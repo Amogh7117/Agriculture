@@ -1,0 +1,74 @@
+# =========================
+# Logs
+# =========================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =========================
+# Node / Vite
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+node_modules/
+dist/
+dist-ssr/
+
+*.local
+
+# =========================
+# Python
+# =========================
+backend/venv/
+venv/
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environment
+.env
+.venv
+
+# =========================
+# Machine Learning Models
+# =========================
+backend/app/models/*.pkl
+backend/app/models/*.joblib
+backend/app/models/*.h5
+backend/app/models/*.pt
+backend/app/models/*.onnx
+
+# =========================
+# Jupyter Notebooks
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# VS Code / IDE
+# =========================
+.vscode/*
+!.vscode/extensions.json
+
+.idea/
+
+# =========================
+# Operating System
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Misc
+# =========================
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
